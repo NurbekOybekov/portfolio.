@@ -1,0 +1,60 @@
+const projects = [
+  {
+    id: 1,
+    title: "YouTube Clone",
+    category: "Video Platforma",
+    description: "YouTube interfeysining zamonaviy klon versiyasi.",
+    tech: ["React", "Tailwind CSS", "JavaScript"],
+    url: "https://youtube-clonee-wdyx.onrender.com",
+  },
+  {
+    id: 2,
+    title: "Admin Dashboard",
+    category: "Boshqaruv Paneli",
+    description: "Ma’lumotlar va boshqaruv uchun qulay admin dashboard.",
+    tech: ["React", "Tailwind CSS", "JavaScript"],
+    url: "https://admin-dasboard-1.onrender.com",
+  },
+  {
+    id: 3,
+    title: "Kirim-Chiqim Dasturi",
+    category: "Moliya Hisobi",
+    description: "Kirim va chiqimlarni kuzatish hamda hisob-kitob dasturi.",
+    tech: ["React", "Tailwind CSS", "JavaScript"],
+    url: "https://kirim-chiqim-dasturi.onrender.com",
+  },
+  {
+    id: 4,
+    title: "Qelvi AI",
+    category: "AI Ustoz",
+    description: "Ingliz tilini o‘rgatadigan sun’iy intellekt ustoz loyihasi.",
+    tech: ["React", "Tailwind CSS", "AI", "JavaScript"],
+    url: "https://qelvi-ai.onrender.com",
+  },
+  {
+    id: 5,
+    title: "News Platform",
+    category: "Yangiliklar",
+    description: "Yangiliklar va maqolalar uchun zamonaviy veb-platforma.",
+    tech: ["React", "Tailwind CSS", "JavaScript"],
+    url: "https://news-platform-o7nl.onrender.com",
+  },
+  {
+    id: 6,
+    title: "Task Manager",
+    category: "Vazifalar",
+    description: "Kundalik vazifalarni rejalashtirish va boshqarish ilovasi.",
+    tech: ["React", "Tailwind CSS", "JavaScript"],
+    url: "https://taskmanager-7rf0.onrender.com",
+  },
+  {
+    id: 7,
+    title: "TechStore",
+    category: "Onlayn Do‘kon",
+    description: "Zamonaviy gadjetlar uchun onlayn do‘kon interfeysi.",
+    tech: ["React", "Tailwind CSS", "JavaScript"],
+    url: "https://techstore-dnqv.onrender.com",
+  },
+];
+
+export default projects;
